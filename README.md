@@ -10,7 +10,7 @@
 
 ## 2. Descripción del Programa
 
-Aplicación de escritorio en C# (Windows Forms) que registra el préstamo de un libro y cobra la mora si se entrega tarde. Usa `DateTimePicker`, `ErrorProvider` y `MessageBox` en un solo formulario (`frmPrestamos`).
+Aplicación de escritorio en C# (Windows Forms) que registra el préstamo de un libro y cobra la mora si se entrega tarde.
 
 ## 3. Datos de Entrada
 
