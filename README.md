@@ -34,13 +34,18 @@ Fecha del préstamo (`dtpPrestamo`) y días de préstamo, de 1 a 15 (`txtDias`).
 
 ## 6. Capturas de Pantalla del Programa en Ejecución
 
-<img width="448" height="193" alt="image" src="https://github.com/user-attachments/assets/116fda68-ad0d-40d7-abfd-2a4d8efa314d" />
+<img width="448" height="191" alt="image" src="https://github.com/user-attachments/assets/0d8d8f05-8574-4148-929a-64379492f345" />
 
-<img width="446" height="194" alt="image" src="https://github.com/user-attachments/assets/29477d67-964b-4fa6-8b97-200c5b56f4a7" />
+<img width="448" height="191" alt="image" src="https://github.com/user-attachments/assets/319d254e-87d2-4fd1-9c99-ada44401fb36" />
 
-<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/1ea770a6-9f4c-449e-8ad9-eeca77c06c34" />
+<img width="449" height="191" alt="image" src="https://github.com/user-attachments/assets/d96a7002-6390-4866-af97-da6a7ddc375c" />
 
-<img width="452" height="206" alt="image" src="https://github.com/user-attachments/assets/4d81f775-8363-4b6b-80ac-eceb5a137788" />
+<img width="447" height="193" alt="image" src="https://github.com/user-attachments/assets/17369524-a638-4321-a295-eba4e947c399" />
+
+<img width="446" height="191" alt="image" src="https://github.com/user-attachments/assets/f3539510-1769-4a38-8afd-deaffa9d38aa" />
+
+
+
 
 
 
