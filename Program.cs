@@ -8,7 +8,6 @@ namespace Pedro_Examen_Final
         [STAThread]
         static void Main()
         {
-            Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new frmPrestamos());
         }
