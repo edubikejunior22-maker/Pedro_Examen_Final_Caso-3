@@ -6,7 +6,7 @@
 * Matrícula: [2025-1422]
 * Asignatura: Programación Básica
 * Evaluación: Examen Final (Caso 3)
-* Profesor: Gamalier Reyes del Carmen
+* Profesor: Gamalier Reyes de Carmen
 
 ## 2. Descripción del Programa
 
