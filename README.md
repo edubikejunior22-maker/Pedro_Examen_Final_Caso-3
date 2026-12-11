@@ -40,9 +40,10 @@ Fecha del préstamo (`dtpPrestamo`) y días de préstamo, de 1 a 15 (`txtDias`).
 
 <img width="447" height="189" alt="image" src="https://github.com/user-attachments/assets/ec6e4bf3-f728-480a-9005-8dc14c0f9c9e" />
 
-<img width="446" height="192" alt="image" src="https://github.com/user-attachments/assets/88ea7494-676f-41d7-b289-c67d9e6e8232" />
+<img width="450" height="193" alt="image" src="https://github.com/user-attachments/assets/0019ce85-1763-49b0-8c87-f8daf6d456a6" />
 
-<img width="448" height="193" alt="image" src="https://github.com/user-attachments/assets/c7f52d57-3590-4bfe-9afc-8ae9bf7a51c8" />
+<img width="449" height="192" alt="image" src="https://github.com/user-attachments/assets/828ca646-1afd-4834-ba1b-b49b94ba5712" />
+
 
 
 
